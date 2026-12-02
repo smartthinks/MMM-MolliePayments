@@ -118,6 +118,38 @@ Voor twee bedrijven, zonder push:
 }
 ```
 
+### Twee bedrijven met pushmeldingen
+
+Gebruik voor push dit complete voorbeeld in hetzelfde bestand. Behoud je eigen
+bedrijfsnamen, Mollie-sleutels en bestaande Pusher-gegevens:
+
+```json
+{
+  "transactionFee": "0.32",
+  "accounts": [
+    { "name": "Bedrijf 1", "apiKey": "live_JOUW_SLEUTEL_1" },
+    { "name": "Bedrijf 2", "apiKey": "live_JOUW_SLEUTEL_2" }
+  ],
+  "push": {
+    "key": "JOUW_PUSHER_APP_KEY",
+    "secret": "JOUW_PUSHER_APP_SECRET",
+    "cluster": "eu",
+    "channel": "private-mmm-mollie"
+  }
+}
+```
+
+Neem het `push`-blok over uit de instellingen van de WordPress-bridge. Gebruik
+op de spiegel en in WordPress dezelfde Pusher-app, cluster en kanaalnaam.
+De **Pusher App ID** is alleen in WordPress nodig. De Mollie-ondertekeningssleutel
+voor de webhook hoort ook in de WordPress-bridge, niet in dit bestand.
+
+Zet daarnaast `webhookEnabled: true` in de moduleconfig. Met
+`pollingEnabled: false` gebruik je binnen kantooruren alleen push; met `true`
+blijft intervalcontrole als reserve actief. De stille controle buiten kantooruren
+blijft afzonderlijk ingesteld. Volg de [pushhandleiding](docs/PUSH-TEST.nl.md)
+voor het instellen van de bridge en de Mollie-webhooks voor beide bedrijven.
+
 Vervang de voorbeeldwaarden lokaal. Zet echte sleutels niet in `config.js`, deze
 modulemap, screenshots of GitHub. Maak de map indien nodig aan en beperk toegang:
 
