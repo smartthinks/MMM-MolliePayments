@@ -67,5 +67,7 @@
   "MOLLIE_METHOD_UNKNOWN": "Moyen de paiement inconnu",
   "MOLLIE_PAID_VIA": "Payé via {method}",
   "MOLLIE_PAYMENT_RECEIVED": "Paiement reçu",
-  "MOLLIE_PAYMENT_COUNT_ONE": "{count} paiement"
+  "MOLLIE_PAYMENT_COUNT_ONE": "{count} paiement",
+  "MOLLIE_FEES_LABEL": "Frais de transaction",
+  "MOLLIE_NET_LABEL": "Solde final calculé"
 }

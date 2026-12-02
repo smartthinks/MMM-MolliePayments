@@ -67,5 +67,7 @@
   "MOLLIE_METHOD_UNKNOWN": "Unknown payment method",
   "MOLLIE_PAID_VIA": "Paid via {method}",
   "MOLLIE_PAYMENT_RECEIVED": "Payment received",
-  "MOLLIE_PAYMENT_COUNT_ONE": "{count} payment"
+  "MOLLIE_PAYMENT_COUNT_ONE": "{count} payment",
+  "MOLLIE_FEES_LABEL": "Transaction fees",
+  "MOLLIE_NET_LABEL": "Calculated closing balance"
 }

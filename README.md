@@ -23,12 +23,11 @@ en betalingen.
 
 ### Twee bedrijven met afzonderlijke weektotalen
 
-![Gecentreerd Mollie × Wero-logo en aparte weektotalen, zonder datum of tijd](docs/screenshots/payments.png)
+![Links uitgelijnd Mollie × Wero-logo en aparte weektotalen, zonder datum of tijd](docs/screenshots/payments.png)
 
 Het grijze mollie × wero-logo staat zonder horizontale lijn boven het overzicht.
 Het volgt automatisch de regio: links bij linkerposities, rechts bij rechterposities
-en gecentreerd bij middenposities. Het eerste screenshot toont linksuitlijning;
-het kostenvoorbeeld toont een middenpositie.
+en gecentreerd bij middenposities. De voorbeelden tonen linksuitlijning.
 Bedrijven blijven gescheiden; een gezamenlijk totaal staat standaard uit.
 De losse betaalregels zijn standaard alleen van vandaag; de weektotalen kunnen
 ook betalingen van eerdere dagen bevatten.

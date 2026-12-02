@@ -27,7 +27,8 @@
 .MMM-MolliePayments .mollie-period-total { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; }
 .MMM-MolliePayments .mollie-period-label { min-width: 0; }
 .MMM-MolliePayments .mollie-period-total > .mollie-amount { white-space: nowrap; text-align: right; }
-.MMM-MolliePayments .mollie-daily-payment { display: flex; justify-content: space-between; gap: 20px; padding: 6px 0; }
+.MMM-MolliePayments .mollie-daily-payment { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding: 6px 0; }
+.MMM-MolliePayments .mollie-amount { font-variant-numeric: tabular-nums; }
 .MMM-MolliePayments .mollie-daily-detail { flex: 1; min-width: 0; }
 .MMM-MolliePayments .mollie-daily-description { white-space: normal; overflow-wrap: anywhere; }
 .MMM-MolliePayments .mollie-daily-payment .mollie-amount { white-space: nowrap; }

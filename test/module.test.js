@@ -578,7 +578,8 @@ test("language controls UI, demo and errors in all four languages without transl
     assert.ok(tree.includes(frontend.t("MOLLIE_PERIOD_WEEK")));
     assert.ok(tree.includes(frontend.formatMoney("49.95", "EUR")));
     assert.equal(tree.includes(frontend.t("MOLLIE_PAYMENT_COUNT", { count: 1 })), false);
-    assert.ok(tree.includes(frontend.t("MOLLIE_NET_TOTAL", { amount: frontend.formatMoney("49.63", "EUR") })));
+    assert.ok(tree.includes(frontend.t("MOLLIE_NET_LABEL")));
+    assert.ok(tree.includes(frontend.formatMoney("49.63", "EUR")));
     assert.equal(tree.includes("server-side diagnostic"), false);
     assert.equal(frontend.getLocale(), "nl-NL");
     frontend.config.weekStartsOn = 5;

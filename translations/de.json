@@ -67,5 +67,7 @@
   "MOLLIE_METHOD_UNKNOWN": "Unbekannte Zahlungsart",
   "MOLLIE_PAID_VIA": "Bezahlt mit {method}",
   "MOLLIE_PAYMENT_RECEIVED": "Zahlung eingegangen",
-  "MOLLIE_PAYMENT_COUNT_ONE": "{count} Zahlung"
+  "MOLLIE_PAYMENT_COUNT_ONE": "{count} Zahlung",
+  "MOLLIE_FEES_LABEL": "Transaktionsgebühren",
+  "MOLLIE_NET_LABEL": "Berechneter Endsaldo"
 }

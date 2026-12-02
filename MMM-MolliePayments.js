@@ -649,8 +649,12 @@ Module.register("MMM-MolliePayments", {
           if (balance.fee === null) {
             add(box, "div", this.t("MOLLIE_FEE_UNKNOWN"), "mollie-notice xsmall");
           } else {
-            add(box, "div", this.t("MOLLIE_TRANSACTION_FEES", { amount: this.formatMoney(balance.fee, balance.currency) + suffix }), "dimmed xsmall");
-            add(box, "div", this.t("MOLLIE_NET_TOTAL", { amount: this.formatMoney(balance.net, balance.currency) + suffix }), "bright mollie-net-total");
+            const feeRow = add(box, "div", "", "mollie-period-total mollie-fees-total dimmed xsmall");
+            add(feeRow, "div", this.t("MOLLIE_FEES_LABEL"), "mollie-period-label");
+            add(feeRow, "div", "−" + this.formatMoney(balance.fee, balance.currency) + suffix, "mollie-amount");
+            const netRow = add(box, "div", "", "mollie-period-total bright mollie-net-total");
+            add(netRow, "div", this.t("MOLLIE_NET_LABEL"), "mollie-period-label");
+            add(netRow, "div", this.formatMoney(balance.net, balance.currency) + suffix, "mollie-amount");
           }
         }
         if (row.outdated) add(box, "div", this.t("MOLLIE_LAST_KNOWN"), "mollie-notice xsmall");

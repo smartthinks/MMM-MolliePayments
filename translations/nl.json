@@ -67,5 +67,7 @@
   "MOLLIE_METHOD_UNKNOWN": "Onbekende betaalmethode",
   "MOLLIE_PAID_VIA": "Betaald via {method}",
   "MOLLIE_PAYMENT_RECEIVED": "Betaling ontvangen",
-  "MOLLIE_PAYMENT_COUNT_ONE": "{count} betaling"
+  "MOLLIE_PAYMENT_COUNT_ONE": "{count} betaling",
+  "MOLLIE_FEES_LABEL": "Transactiekosten",
+  "MOLLIE_NET_LABEL": "Berekend eindsaldo"
 }
