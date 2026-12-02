@@ -1,0 +1,40 @@
+.MMM-MolliePayments .mollie-wrapper { width: var(--mollie-region-width, 100%); max-width: 100%; box-sizing: border-box; text-align: left; }
+.MMM-MolliePayments header { border-bottom: 0; }
+.MMM-MolliePayments header:empty { display: none; }
+.MMM-MolliePayments .mollie-brand { margin: 0; }
+.MMM-MolliePayments .mollie-logo { display: block; width: var(--mollie-logo-width, 204px); max-width: 100%; height: auto; margin: 0 auto; filter: brightness(3) contrast(3) brightness(0.4); transform: translateY(-3px); }
+.region.left .MMM-MolliePayments .mollie-logo { margin-left: 0; margin-right: auto; transform: translate(calc(-5.230769% + 1px), -3px); }
+.region.right .MMM-MolliePayments .mollie-logo { margin-left: auto; margin-right: 0; transform: translate(calc(5.076923% - 1px), -3px); }
+.MMM-MolliePayments .mollie-payments { width: 100%; border-collapse: collapse; }
+.MMM-MolliePayments .mollie-payments td { padding: 9px 0; vertical-align: middle; border-bottom: 1px solid #333; }
+.MMM-MolliePayments .mollie-detail { min-width: 110px; }
+.MMM-MolliePayments .mollie-company { color: #aaa; }
+.MMM-MolliePayments .mollie-description { max-width: 260px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.MMM-MolliePayments .mollie-payments .mollie-amount { text-align: right; padding-left: 18px; white-space: nowrap; }
+.MMM-MolliePayments .mollie-payments .mollie-status { text-align: right; padding-left: 18px; font-size: 0.8em; }
+.MMM-MolliePayments .mollie-paid { color: #7fdaa0; }
+.MMM-MolliePayments .mollie-open, .MMM-MolliePayments .mollie-pending, .MMM-MolliePayments .mollie-authorized { color: #efc96c; }
+.MMM-MolliePayments .mollie-failed, .MMM-MolliePayments .mollie-error { color: #f38b8b; }
+.MMM-MolliePayments .mollie-notice { color: #efc96c; margin-bottom: 8px; }
+.MMM-MolliePayments .mollie-error { margin-bottom: 8px; }
+.MMM-MolliePayments .mollie-updated { margin-top: 10px; }
+.MMM-MolliePayments .mollie-summary { margin-bottom: 18px; }
+.MMM-MolliePayments .mollie-summary-row { padding: 10px 0; border-bottom: 1px solid #333; }
+.MMM-MolliePayments .mollie-summary-row:last-child { border-bottom: 0; }
+.MMM-MolliePayments .mollie-brand + .mollie-summary > .mollie-summary-row:first-child { padding-top: 0; }
+.MMM-MolliePayments .mollie-summary-name { font-size: 0.8em; }
+.MMM-MolliePayments .mollie-week-total { margin: 3px 0; }
+.MMM-MolliePayments .mollie-period-total { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; }
+.MMM-MolliePayments .mollie-period-label { min-width: 0; }
+.MMM-MolliePayments .mollie-period-total > .mollie-amount { white-space: nowrap; text-align: right; }
+.MMM-MolliePayments .mollie-daily-payment { display: flex; justify-content: space-between; gap: 20px; padding: 6px 0; }
+.MMM-MolliePayments .mollie-daily-detail { flex: 1; min-width: 0; }
+.MMM-MolliePayments .mollie-daily-description { white-space: normal; overflow-wrap: anywhere; }
+.MMM-MolliePayments .mollie-daily-payment .mollie-amount { white-space: nowrap; }
+.MMM-MolliePayments .mollie-net-total { margin: 4px 0; }
+.mollie-money-layer { position: fixed; inset: 0; z-index: 9999; pointer-events: none; overflow: hidden; }
+.MMM-MolliePayments.mollie-money-host { position: relative; }
+.MMM-MolliePayments.mollie-money-test-host { min-width: min(320px, 80vw); min-height: 180px; }
+.mollie-money-layer.mollie-money-local { position: absolute; z-index: 10; }
+.mollie-money-actor { position: absolute; top: 0; left: 0; width: 80px; aspect-ratio: 1; will-change: transform; }
+.mollie-money-actor img { width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 5px 12px #e8b54488); }

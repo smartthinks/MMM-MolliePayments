@@ -1,0 +1,13 @@
+/* Standaard is geen eigen CSS nodig: de module volgt MagicMirror.
+ * Dit voorbeeldbestand wordt niet automatisch geladen.
+ * Alleen voor een bewuste eigen schaal kun je onderstaande regel
+ * zonder commentaartekens in MagicMirror/css/custom.css opnemen.
+ * .MMM-MolliePayments { zoom: 0.9; }
+ */
+
+/* Optioneel: verwijder de commentaartekens voor een compactere breedte.
+.MMM-MolliePayments .mollie-wrapper {
+  width: 420px;
+  max-width: calc(100vw - 120px);
+}
+*/

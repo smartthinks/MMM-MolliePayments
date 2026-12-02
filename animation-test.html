@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MMM-MolliePayments — animatietest</title>
+  <link rel="stylesheet" href="MMM-MolliePayments.css">
+  <style>
+    body { margin: 0; min-height: 100vh; background: #000; color: #ddd; font: 18px Arial, sans-serif; }
+    main { padding: 32px; }
+    h1 { font-size: 24px; }
+    p { max-width: 500px; line-height: 1.5; color: #aaa; }
+    button { padding: 12px 18px; margin: 0 8px 8px 0; font: inherit; border: 1px solid #777; border-radius: 6px; background: #222; color: white; cursor: pointer; }
+    .animation-preview { width: min(420px, 85vw); height: 240px; border: 1px solid #555; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <main>
+    <label for="language" id="language-label">Taal</label>
+    <select id="language">
+      <option value="nl">Nederlands</option>
+      <option value="en">English</option>
+      <option value="de">Deutsch</option>
+      <option value="fr">Français</option>
+    </select>
+    <label><input id="audio" type="checkbox"> <span id="audio-label">Kassageluid</span></label>
+    <label><span id="audio-count-label">Aantal keer</span> <input id="audio-repeat" type="number" min="1" max="20" value="1" style="width:4em"></label>
+    <label><span id="scope-label">Animatiegebied</span>
+      <select id="scope"><option id="scope-module" value="module">Binnen de module</option><option id="scope-fullscreen" value="fullscreen">Hele scherm</option></select>
+    </label>
+    <h1 id="test-title">Geldzak — animatietest</h1>
+    <p id="test-description">De geldzak springt 5 seconden in het gekozen gebied. Deze test gebruikt geen API-sleutels en haalt geen betalingen op.</p>
+    <button id="play" type="button">Nogmaals testen</button>
+    <button id="stop" type="button">Stoppen</button>
+    <div id="mollie-animation-demo" class="MMM-MolliePayments animation-preview"></div>
+  </main>
+  <script src="animation-test-i18n.js"></script>
+  <script>var moneyDemo; var Module = { register: function (name, value) { moneyDemo = value; } };</script>
+  <script src="MMM-MolliePayments.js"></script>
+  <script>
+    moneyDemo.config = Object.assign({}, moneyDemo.defaults);
+    moneyDemo.config.officeHours = { enabled: false }; // Losse test mag op ieder tijdstip.
+    moneyDemo.identifier = "mollie-animation-demo";
+    moneyDemo.translate = animationTestTranslate;
+    moneyDemo.file = function (path) { return path; };
+    document.getElementById("play").addEventListener("click", function () {
+      moneyDemo.stopMoneyAnimation();
+      moneyDemo.config.audioEnabled = document.getElementById("audio").checked;
+      moneyDemo.config.audioRepeatCount = Number(document.getElementById("audio-repeat").value);
+      moneyDemo.config.moneyAnimationScope = document.getElementById("scope").value;
+      moneyDemo.playMoneyAnimation();
+    });
+    document.getElementById("audio").addEventListener("change", function () {
+      moneyDemo.config.audioEnabled = this.checked;
+      if (!this.checked) moneyDemo.stopPaymentSound();
+    });
+    document.getElementById("stop").addEventListener("click", function () { moneyDemo.stopMoneyAnimation(); });
+    moneyDemo.playMoneyAnimation();
+  </script>
+</body>
+</html>
